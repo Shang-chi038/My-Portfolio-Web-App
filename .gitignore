@@ -1,0 +1,13 @@
+# Ignoring the virtual environment folder
+_portfolio_venv/
+
+# Ignoring Python cache files
+__pycache__/
+
+# Ignoring VSCode settings folder
+.vscode/
+
+# Ignoring VSCode Workspace settings file
+templates/Portfolio.code-workspace
+# Or
+**/Portfolio.code-workspace
